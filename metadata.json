@@ -1,0 +1,5 @@
+{
+  "name": "Audio Architect",
+  "description": "An AI-powered audio analysis tool. Extracts style prompts, BPM, lyrics, and vocal types from uploaded audio files using Gemini Vision/Audio capabilities.",
+  "requestFramePermissions": []
+}
